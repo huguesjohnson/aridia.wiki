@@ -4,6 +4,8 @@ This is a list of possible additions to Aridia. This is not called a "roadmap" b
 Props to lory1990 for his work on the PSIII disassembly that was used to uncover these items. Please see http://www.romhacking.net/documents/690/ for the full disassembly.
 * Button mappings - this is a lot of work but would be really cool, even better if 6-button support is somehow possible
 * Item & weapon editing - support for bytes 15+16 to change item type and whether it is droppable
+* Which items are removed between generations (very limited options here and it's hard to think of a UI that works)
+* In treasure chest tab, allow chests to contain money, including adding the one from the beginning of the game
 * Enemy group editing - something like:
 * 1. Dropdown to select generation 
 * 2. Dynamically populated dropdown to select location
@@ -11,7 +13,7 @@ Props to lory1990 for his work on the PSIII disassembly that was used to uncover
 * 4. Edit members of the group
 
 # Map editing
-* Code for "Nemesis" compression & decompression
+* Write code for "Nemesis" compression & decompression
 * UI for map editing
 
 # Usability Improvements
