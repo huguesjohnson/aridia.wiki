@@ -6,6 +6,9 @@ Props to lory1990 for his work on the PSIII disassembly that was used to uncover
 * Item & weapon editing - support for bytes 15+16 to change item type and whether it is droppable
 * Which items are removed between generations (very limited options here and it's hard to think of a UI that works)
 * In treasure chest tab, allow chests to contain money, including adding the one from the beginning of the game
+* Technique power growth
+* Rate of random battles
+* Which NPCs are in which towns
 * Enemy group editing - something like:
 * 1. Dropdown to select generation 
 * 2. Dynamically populated dropdown to select location
@@ -15,6 +18,9 @@ Props to lory1990 for his work on the PSIII disassembly that was used to uncover
 # Map editing
 * Write code for "Nemesis" compression & decompression
 * UI for map editing
+
+# Project structure
+* Move MDLib into a new repository and add it as a dependency instead of packaging with Aridia
 
 # Usability Improvements
 * Label all treasure chests with a description of the location
