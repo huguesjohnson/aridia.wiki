@@ -1,3 +1,3 @@
-Most Aridia documentation is at the [http://www.huguesjohnson.com/aridia/](Aridia homepage).
+Most Aridia documentation is at the [Aridia homepage](http://www.huguesjohnson.com/aridia/).
 
 The [https://github.com/huguesjohnson/aridia/wiki/Backlog](project backlog) is kept in this wiki.
