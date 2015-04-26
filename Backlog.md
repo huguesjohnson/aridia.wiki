@@ -3,7 +3,6 @@ This is a list of possible additions to Aridia. This is not called a "roadmap" b
 # Features found through disassembly
 Props to lory1990 for his work on the PSIII disassembly that was used to uncover these items. Please see http://www.romhacking.net/documents/690/ for the full disassembly.
 * Button mappings - this is a lot of work but would be really cool, even better if 6-button support is somehow possible
-* Item & weapon editing - support for bytes 15+16 to change item type and whether it is droppable
 * Which items are removed between generations (very limited options here and it's hard to think of a UI that works)
 * In treasure chest tab, allow chests to contain money, including adding the one from the beginning of the game
 * Technique power growth
@@ -25,3 +24,8 @@ Props to lory1990 for his work on the PSIII disassembly that was used to uncover
 # Usability Improvements
 * Label all treasure chests with a description of the location
 * Identify the remaining "unknown" palettes
+* In Windows 8 Aridia requires administrator permission to run correctly, need to determine which security setting changed from Windows 7 and resolve this
+* Make the UI less ugly in Mono
+
+# Other
+* Test in Windows 10
