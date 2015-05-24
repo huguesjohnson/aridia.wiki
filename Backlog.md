@@ -20,12 +20,13 @@ Props to lory1990 for his work on the PSIII disassembly that was used to uncover
 
 # Project structure
 * Move MDLib into a new repository and add it as a dependency instead of packaging with Aridia
+* Only keep one copy of xdata files (i.e. if DEBUG then path = path to debug file folder)
 
 # Usability Improvements
-* Label all treasure chests with a description of the location
 * Identify the remaining "unknown" palettes
-* In Windows 8 Aridia requires administrator permission to run correctly, need to determine which security setting changed from Windows 7 and resolve this
+* In Windows 8 Aridia requires administrator permission to run correctly
 * Make the UI less ugly in Mono
 
 # Other
 * Test in Windows 10
+* Supporting Japanese or Brazilian ROM editing would be a large effort because a) the mapping are different b) the character encodings on the UI need to be addressed and c) would I need to test on the international OS versions too?
