@@ -7,8 +7,8 @@ Props to lory1990 for his work on the PSIII disassembly that was used to uncover
 * In treasure chest tab, allow chests to contain money, including adding the one from the beginning of the game
 * Technique power growth
 * Rate of random battles
-* Which NPCs are in which towns
-* Enemy group editing - something like:
+* Which NPCs are in which towns (beta complete, needs more work)
+* Enemy group editing (final version) - something like:
 * 1. Dropdown to select generation 
 * 2. Dynamically populated dropdown to select location
 * 3. List of enemy groups for that generation+location combination
@@ -26,6 +26,7 @@ Props to lory1990 for his work on the PSIII disassembly that was used to uncover
 * Identify the remaining "unknown" palettes
 * In Windows 8 Aridia requires administrator permission to run correctly
 * Make the UI less ugly in Mono
+* Tile editor could resize grid to fit image
 
 # Other
 * Test in Windows 10
